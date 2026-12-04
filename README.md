@@ -1,9 +1,9 @@
 <h1 align="center">Hi, I'm Lechnio 👋</h1>
-<p align="center"><b>C++ Developer · Reverse Engineer · Security Researcher</b></p>
+<p align="center"><b>C++/Rust Developer · Reverse Engineer · Security Researcher</b></p>
 
 <p align="center">
   <img src="https://img.shields.io/github/stars/Lechnio?style=for-the-badge&logo=github&label=Total%20stars&color=yellow" alt="Total stars"/>
-  <a href="https://buymeacoffee.com/Lechnio"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee"/></a>
+  <a href="https://buymeacoffee.com/Lechnio"><img src="https://img.shields.io/badge/Support%20my%20work-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Support my work"/></a>
   <a href="https://discord.com/users/589199965444636682"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/></a>
 </p>
 
@@ -11,7 +11,7 @@
 
 ### About me
 
-C++ developer with a long-standing focus on IT and application security.
+C++/Rust developer with a long-standing focus on IT and application security.
 I started as a hobbyist pentesting public-facing services and now work on it commercially:
 I lead the development of a cutting-edge **anti-cheat system for multiplayer games** and
 **reverse-engineer Windows software**.
@@ -28,6 +28,8 @@ and I intend to stay ahead in that race.
 - 🧨 **Offensive security**: researching new attack techniques and building tooling for them
 - 📡 **RF hacking**: Sub-GHz and infrared signal analysis, remote and rolling-code protocols, on-device tooling
 - 🦀 **Currently**: building with **Rust** alongside C++
+
+Researches: https://lechnio.github.io
 
 ### Tech & tools
 
